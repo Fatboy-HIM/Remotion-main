@@ -39,11 +39,15 @@ The job lists the channel each run and appends unseen uploads at the bottom as `
 | sEAWgP8YCE8 | How I Sketch 3D Characters In Blender | 10:52 | P2 | queued | |
 | F93u9iBaIlA | How I Turn 2D Drawings Into 3D Illustrations | 11:39 | P2 | queued | |
 | mxqLiGzMZPc | Watch This Video If You Think Creating 3D Characters Is HARD | 6:04 | P2 | queued | |
+| 2oRPdubF1zo | How to Blockout ANY Face \| Blender Tutorial (stream replay) | 49:06 | P1 | queued | |
+| rCROo2_oiMI | The ART of Sculpting Appealing Faces - Real Time Process (stream) | 1:01:35 | P2 | queued | stream: low density |
+| _SGpUdqNNUI | Concept Art to Finished Sculpt In Under 1 Hour (stream) | 1:04:35 | P2 | queued | stream: low density |
+| E4HkD-6yi70 | sculpting big moooscles in blender from scratch (stream) | 1:05:26 | P2 | queued | stream: low density |
+| CsUiog0iSNM | Sketching & Sculpting 3D Characters LIVE In Blender (stream) | 1:29:46 | P2 | queued | stream: low density |
+| LNwC9FmEL4A | Master-Study Sculpt of WASABI from Big Hero 6 In Blender (stream) | 1:55:15 | P2 | queued | stream: low density |
 
-Videos past the first 30 (older uploads, and live-stream replays under the channel's Live tab such as
-`rCROo2_oiMI`, `CsUiog0iSNM`, `_SGpUdqNNUI`, `LNwC9FmEL4A`, `2oRPdubF1zo`, `E4HkD-6yi70`) are not listed yet:
-the job pages through the channel (`continuation`) and appends them as `queued` P2. Stream replays are
-long and often low-density; process them last.
+Older uploads past the first 30 are not listed yet: the job pages through the channel listing and appends
+them as `queued` P2. Process stream replays last (long, often low density).
 
 ## Progress (chunked/partial videos and run log)
 
