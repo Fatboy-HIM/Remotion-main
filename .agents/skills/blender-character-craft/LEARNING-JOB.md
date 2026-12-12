@@ -4,6 +4,14 @@ Goal: keep extending [SKILL.md](SKILL.md) and [notes/](notes/) with what the Ken
 teaches about Blender character creation, until the backlog in [LEDGER.md](LEDGER.md) is done.
 Each run is a fresh session with no memory: **the repository is the only state.** Read the ledger first.
 
+## Preflight (do this before anything else)
+
+This job needs the **Firecrawl connector** (`alexandria_library_read`, provider `youtube-com`). Use ToolSearch to
+find it. youtube.com is blocked by the sandbox network, so there is no fallback by direct fetch.
+If the connector's tools are not available, **stop immediately**: change nothing, push nothing, and report
+"Firecrawl connector missing on this scheduled task: add it at the routine's settings page on claude.ai/code/routines".
+Do not substitute guesses or training-data knowledge about the channel.
+
 ## Per-run procedure
 
 1. **Repo + branch.** Work in `Fatboy-HIM/Remotion-main`. If it is not checked out, attach it with
